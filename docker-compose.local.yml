@@ -1,0 +1,12 @@
+services:
+  porter-api:
+    container_name: porter-api
+    user: node
+    restart: unless-stopped
+    tty: true
+    build:
+      dockerfile: ./.config/docker/node/Dockerfile.local
+    volumes:
+      - ./:/app/
+    ports:
+      - ${APP_PORT:-3001}:3001

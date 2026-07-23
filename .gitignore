@@ -1,0 +1,14 @@
+# Dependências
+node_modules/
+
+# Banco de dados em arquivo (recriado pelo seed)
+data/db.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / SO
+.idea/
+.vscode/
+.DS_Store

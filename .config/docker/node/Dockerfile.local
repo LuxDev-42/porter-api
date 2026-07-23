@@ -1,0 +1,10 @@
+FROM node:lts-alpine
+
+WORKDIR /app
+
+COPY ./.config/docker/node/start-local.sh /usr/local/bin/start-local.sh
+RUN chmod +x /usr/local/bin/start-local.sh
+
+EXPOSE 3001
+
+CMD ["/usr/local/bin/start-local.sh"]
